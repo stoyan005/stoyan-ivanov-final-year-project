@@ -1,13 +1,19 @@
-# dependencies
-node_modules/
+# Python environments
 venv/
 
-# Python
+# React dependencies
+node_modules/
+
+# Dataset folders
+model/data_raw/
+model/data/
+
+# Python cache
 __pycache__/
 *.pyc
 
-# React build
+# Build folders
 build/
 
-# OS files
-.DS_Store
+# Environment variables
+.env
